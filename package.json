@@ -1,0 +1,16 @@
+{
+  "name": "cookiesoff",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "sh scripts/build.sh",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "klaro": "0.7.21",
+    "playwright": "1.63.0",
+    "tarteaucitronjs": "1.40.0",
+    "vanilla-cookieconsent": "3.3.1"
+  }
+}

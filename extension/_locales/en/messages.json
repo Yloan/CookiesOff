@@ -1,0 +1,6 @@
+{
+  "description": { "message": "Automatically refuses cookies on every site. Lightweight, free, open source, no data collection." },
+  "on": { "message": "Automatic refusal is on for this site" },
+  "off": { "message": "Turned off on this site" },
+  "unavailable": { "message": "Not available on this page" }
+}
