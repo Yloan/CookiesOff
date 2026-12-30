@@ -43,10 +43,18 @@ Le même script s'installe avec l'app open source [Userscripts](https://apps.app
 
 Le bouton pour couper un site n'existe pas dans cette version.
 
-### Brave sur téléphone
+### Brave sur Android
 
-- **iPhone** : Brave n'y accepte pas les extensions.
-- **Android** : la prise en charge débute (Brave 1.102, option `brave://flags/#brave-android-extensions`) et passe par le Chrome Web Store, où CookiesOff n'est pas encore publiée.
+La prise en charge des extensions par Brave Android est récente et expérimentale. Il faut la version 1.102 ou plus récente ; si le Play Store propose encore une version antérieure, elle se trouve dans les [versions officielles de Brave](https://github.com/brave/brave-browser/releases).
+
+1. Ouvrez `brave://flags/#brave-android-extensions`, activez l'option et relancez Brave.
+2. Ouvrez [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) dans le Chrome Web Store, avec « Version pour ordinateur » cochée dans le menu, et ajoutez-la.
+3. Ouvrez `brave://extensions`, puis les détails de Tampermonkey, et activez **Autoriser les scripts utilisateur**. Si cette option n'apparaît pas, activez le **Mode développeur**.
+4. Ouvrez [cookiesoff.user.js](https://raw.githubusercontent.com/Yloan/CookiesOff/main/userscript/cookiesoff.user.js) et touchez **Installer**.
+
+Cette méthode n'a pas encore été essayée sur un téléphone. Elle ne sera plus nécessaire quand CookiesOff sera sur le Chrome Web Store : voir [`store`](store/README.md).
+
+Sur iPhone, Brave n'accepte pas les extensions.
 
 ## Limites connues
 
@@ -63,4 +71,4 @@ npm run build   # dist/cookiesoff.zip et userscript/cookiesoff.user.js
 
 Si Chromium manque : `npx playwright install chromium`.
 
-Licence [MIT](LICENSE).
+Licence [MIT](LICENSE). [Confidentialité](PRIVACY.md).
