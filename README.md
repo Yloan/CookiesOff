@@ -56,6 +56,17 @@ Cette méthode n'a pas encore été essayée sur un téléphone. Elle ne sera pl
 
 Sur iPhone, Brave n'accepte pas les extensions.
 
+## Option : murs « cookies ou payer »
+
+Certains sites ne laissent le choix qu'entre accepter les cookies et s'abonner. Un second script, à installer en plus et seulement si vous le voulez, masque ce mur et réactive le défilement, sans rien accepter.
+
+- **L'activer** : avec Tampermonkey ou Userscripts déjà en place, ouvrez [cookiesoff-murs.user.js](https://raw.githubusercontent.com/Yloan/CookiesOff/main/userscript/cookiesoff-murs.user.js) et touchez **Installer**.
+- **Le couper** : désactivez-le dans la liste des scripts.
+
+Il ne montre que ce qui est déjà dans la page. Si le site n'a pas envoyé l'article, ou déclare qu'il est réservé aux abonnés, il ne touche à rien. Le mur peut revenir à chaque page, puisque aucun choix n'est enregistré.
+
+Le statut légal de ces murs, et du fait de les masquer, n'est pas tranché. Ce script n'est pas dans l'extension : le Chrome Web Store [interdit de contourner les paywalls](https://developer.chrome.com/docs/webstore/program-policies/malicious-and-prohibited).
+
 ## Limites connues
 
 - Les bannières sont reconnues par les boutons des principales plateformes et par les mots des boutons dans une quinzaine de langues. Certaines passeront au travers : ouvrez une issue avec l'adresse du site.
