@@ -1,0 +1,6 @@
+{
+  "description": { "message": "Refuse automatiquement les cookies sur tous les sites. Léger, gratuit, open source, sans collecte de données." },
+  "on": { "message": "Refus automatique activé sur ce site" },
+  "off": { "message": "Désactivé sur ce site" },
+  "unavailable": { "message": "Pas disponible sur cette page" }
+}
